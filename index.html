@@ -11,7 +11,7 @@
 <meta property="og:locale" content="tr_TR">
 <meta name="theme-color" content="#6E48DB">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%236E48DB'/><text x='50' y='68' font-size='56' text-anchor='middle'>💜</text></svg>">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=2">
 </head>
 <body>
 
@@ -33,14 +33,17 @@
       <div>
         <span class="etiket">Evli çiftler için</span>
         <h1>Ortak hayatınız,<br><span>tek uygulamada.</span></h1>
-        <p class="alt">Alışveriş listesi, takvim, bütçe ve birikim hedefleriniz bir yerde. Her gün bir soru, date fikirleri ve anılarınızla ilişkiniz de canlı kalsın.</p>
-        <a class="magaza" href="#" aria-disabled="true">
-          <svg width="20" height="24" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-          <span><small>Çok yakında</small>App Store'da</span>
-        </a>
+        <p class="alt">Liste, takvim, bütçe ve birikim bir yerde. Her gün bir soru, date fikirleri ve anılarınızla aranızdaki bağ da canlı kalsın.</p>
+        <div class="dugmeler">
+          <a class="magaza" href="#" aria-disabled="true"><span><small>Çok yakında</small>App Store'da</span></a>
+          <a class="ikincil-link" href="#ozellikler">Neler var? ↓</a>
+        </div>
         <p class="not">iPhone için. Android sürümü de yolda.</p>
       </div>
-      <div>
+      <div class="sahne">
+        <div class="balon b1"><b>Beyza</b>Market listesine süt ekledim 🥛</div>
+        <div class="balon b2"><b>Günün sorusu</b>İkiniz de cevapladınız, cevaplar açıldı 💜</div>
+        <div class="balon b3"><b>Hatırlatma</b>Yarın evlilik yıl dönümünüz 🎉</div>
         <div class="telefon" role="img" aria-label="Tam Bizlik uygulamasının Bugün ekranı">
           <div class="ekran">
             <h4>Bugün</h4>
@@ -57,22 +60,104 @@
     </div>
   </section>
 
-  <section class="gri" id="ozellikler">
+  <section id="ozellikler">
     <div class="kap">
-      <h2>Evin düzeni de, aranızdaki bağ da.</h2>
-      <p class="bolum-alt">Tam Bizlik iki kişilik bir ekip için tasarlandı. Biriniz ekler, öbürünüz anında görür.</p>
-      <div class="izgara">
-        <div class="ozellik"><div class="e">📝</div><h3>Ortak liste ve takvim</h3><p>Market, ev işleri, yapılacaklar. Doğum günleri, randevular ve yıl dönümleri hatırlatmalarıyla birlikte.</p></div>
-        <div class="ozellik"><div class="e">💰</div><h3>Bütçe ve birikim</h3><p>Harcamaları birlikte takip edin, aylık sınır koyun, tatil ya da ev için ortak birikim hedefleri oluşturun.</p></div>
-        <div class="ozellik"><div class="e">💬</div><h3>Günün sorusu</h3><p>Her gün yeni bir soru. İkiniz de cevaplayınca cevaplar birlikte açılır. Cevapladıkça aşk bitkiniz büyür 🌱</p></div>
-        <div class="ozellik"><div class="e">💕</div><h3>Date fikirleri</h3><p>Evde ya da dışarıda, ücretsiz ya da özel. Yüz hazır fikir, yapacaklarınız ve yaptıklarınız.</p></div>
-        <div class="ozellik"><div class="e">📸</div><h3>Anılar</h3><p>Ortak fotoğraf albümünüz. "Bir yıl önce bugün" ile güzel günleriniz yeniden karşınıza çıksın.</p></div>
-        <div class="ozellik"><div class="e">😊</div><h3>Ruh hali</h3><p>"Bugün nasılsın?" Tek dokunuşla eşinize nasıl hissettiğinizi gösterin.</p></div>
+      <h2 style="text-align:center">Evin düzeni de, aranızdaki bağ da.</h2>
+      <p class="bolum-alt" style="margin:0 auto 72px;text-align:center">İki kişilik bir ekip için tasarlandı. Biriniz ekler, öbürünüz anında görür.</p>
+      <div class="satirlar">
+
+        <div class="oz-satir">
+          <div class="oz-metin">
+            <span class="hap">📝 Liste &amp; Takvim</span>
+            <h3>"Süt aldın mı?" sorusuna son.</h3>
+            <p>Market, ev işleri ve yapılacaklar ortak listelerde. Biriniz ekler, öbürü markette işaretler.</p>
+            <ul><li>Doğum günü ve yıl dönümü hatırlatmaları</li><li>"Sadece ben" ile size özel etkinlikler</li></ul>
+          </div>
+          <div class="oz-gorsel"><div class="telefon kucuk"><div class="ekran">
+            <h4>🛒 Market</h4>
+            <div class="kart">
+              <div class="tik ok"><span class="kutu"></span><span>Süt</span></div>
+              <div class="tik ok"><span class="kutu"></span><span>Ekmek</span></div>
+              <div class="tik"><span class="kutu"></span><span>Domates (1 kg)</span></div>
+              <div class="tik"><span class="kutu"></span><span>Deterjan</span></div>
+              <div class="tik"><span class="kutu"></span><span>Kahve</span></div>
+            </div>
+            <div class="kart acik"><span class="k">CUMARTESİ</span><b>🎂 Annemin doğum günü</b>Hediyeyi Beyza alacak</div>
+          </div></div></div>
+        </div>
+
+        <div class="oz-satir">
+          <div class="oz-metin">
+            <span class="hap">💰 Bütçe &amp; Birikim</span>
+            <h3>Paranız nereye gidiyor, birlikte görün.</h3>
+            <p>Harcamaları kategoriye göre girin, aylık sınır koyun. Tatil ya da ev için ortak hedefe birlikte biriktirin.</p>
+            <ul><li>Kim ne ödedi, tek bakışta</li><li>Banka bağlantısı yok, kontrol sizde</li></ul>
+          </div>
+          <div class="oz-gorsel mor"><div class="telefon kucuk"><div class="ekran">
+            <h4>Bütçe</h4>
+            <div class="kart"><span class="k">ARALIK</span><b>₺18.450 / ₺25.000</b><div class="cubuk"><i style="width:74%"></i></div></div>
+            <div class="kart">
+              <div class="satir"><span>🛒 Market</span><span>₺6.200</span></div>
+              <div class="satir"><span>🏠 Fatura</span><span>₺4.150</span></div>
+              <div class="satir"><span>🍽️ Dışarıda</span><span>₺2.900</span></div>
+            </div>
+            <div class="kart acik"><span class="k">BİRİKİM HEDEFİ</span><b>🏖️ Yaz tatili</b>₺32.000 / ₺50.000<div class="cubuk"><i style="width:64%"></i></div></div>
+          </div></div></div>
+        </div>
+
+        <div class="oz-satir">
+          <div class="oz-metin">
+            <span class="hap">💬 Günün Sorusu</span>
+            <h3>Her gün birbirinizi biraz daha tanıyın.</h3>
+            <p>Her gün yeni bir soru. İkiniz de cevaplayınca cevaplar birlikte açılır. Cevapladıkça aşk bitkiniz büyür 🌱</p>
+            <ul><li>Tepki ve yorumlarla sohbet devam eder</li><li>Konu konu soru paketleri</li></ul>
+          </div>
+          <div class="oz-gorsel"><div class="telefon kucuk"><div class="ekran">
+            <h4>Biz 💜</h4>
+            <div class="kart mor"><span class="k">GÜNÜN SORUSU</span><b>İlk buluşmamızda seni en çok ne etkiledi?</b></div>
+            <div class="kart"><span class="k">SEN</span>Gülüşün. Hâlâ aynı 😊</div>
+            <div class="kart"><span class="k">BEYZA</span>Garsona ne kadar kibar davrandığın 💜</div>
+            <div class="kart acik" style="text-align:center"><b>🌱 Aşk bitkiniz büyüyor</b>12 gün üst üste</div>
+          </div></div></div>
+        </div>
+
+        <div class="oz-satir">
+          <div class="oz-metin">
+            <span class="hap">💕 Date Fikirleri</span>
+            <h3>"Bu akşam ne yapsak?" derdine 100 cevap.</h3>
+            <p>Evde ya da dışarıda, ücretsiz ya da özel. Beğendiklerinizi kaydedin, yaptıklarınızı anı olarak saklayın.</p>
+          </div>
+          <div class="oz-gorsel mor"><div class="telefon kucuk"><div class="ekran">
+            <h4>Date 💕</h4>
+            <div class="kart"><b>🍝 Evde İtalyan gecesi</b>Evde · Ücretsiz</div>
+            <div class="kart"><b>🌅 Gün doğumunu izleyin</b>Dışarıda · Ücretsiz</div>
+            <div class="kart"><b>🎨 Birlikte seramik atölyesi</b>Dışarıda · Özel</div>
+            <div class="kart acik"><b>📅 Cumartesi planlandı</b>Piknik + film</div>
+          </div></div></div>
+        </div>
+
+        <div class="oz-satir">
+          <div class="oz-metin">
+            <span class="hap">📸 Anılar</span>
+            <h3>Güzel günleriniz kaybolmasın.</h3>
+            <p>Ortak fotoğraf albümünüz. "Bir yıl önce bugün" ile anılarınız yeniden karşınıza çıkar.</p>
+          </div>
+          <div class="oz-gorsel"><div class="telefon kucuk"><div class="ekran">
+            <h4>Anılar</h4>
+            <div class="kart acik"><span class="k">BİR YIL ÖNCE BUGÜN</span><b>Kapadokya 🎈</b></div>
+            <div class="foto">
+              <div style="background:#E4DAFF">🎈</div><div style="background:#FFE3E3">🎂</div>
+              <div style="background:#DDF3E4">🌲</div><div style="background:#FFF1D6">🏖️</div>
+            </div>
+          </div></div></div>
+        </div>
+
       </div>
+      <div class="orta"><a class="magaza" href="#" aria-disabled="true"><span><small>Çok yakında</small>App Store'da</span></a></div>
     </div>
   </section>
 
-  <section id="premium">
+  <section class="gri" id="premium">
     <div class="kap">
       <h2>Ücretsiz başlayın. İsterseniz Premium.</h2>
       <p class="bolum-alt">Uygulamanın temel özellikleri ücretsiz. Premium'u biriniz alır, ikiniz de kullanırsınız.</p>
@@ -96,7 +181,7 @@
     </div>
   </section>
 
-  <section class="gri" id="guven">
+  <section id="guven">
     <div class="kap">
       <h2>Sadece ikinizin.</h2>
       <p class="bolum-alt">Paylaştıklarınız size özel. Bunu tasarımın merkezine koyduk.</p>
@@ -109,29 +194,38 @@
     </div>
   </section>
 
-  <section id="sss">
+  <section class="gri" id="sss">
     <div class="kap" style="max-width:780px">
       <h2>Sık sorulanlar</h2>
       <p class="bolum-alt">Aklınıza takılan başka bir şey olursa <a href="mailto:destek@tambizlik.com.tr">destek@tambizlik.com.tr</a> adresine yazın.</p>
-      <details><summary>Eşimle nasıl bağlanırım?</summary><p>Uygulamaya girdikten sonra size özel bir davet kodu oluşur. Eşiniz kodu kendi telefonunda girer, ortak alanınız hazır olur.</p></details>
-      <details><summary>Premium'u ikimiz de mi almalıyız?</summary><p>Hayır. Biriniz Premium alır, ikiniz de Premium olursunuz. Eşinizin ekranında kimin sayesinde Premium olduğu yazar.</p></details>
-      <details><summary>Telefonumu değiştirirsem verilerim kaybolur mu?</summary><p>Hayır. Verileriniz telefonda değil, hesabınızda saklanır. Yeni telefonda aynı hesapla giriş yapmanız yeterli.</p></details>
-      <details><summary>Bağlantıyı kaldırırsak ortak verilere ne olur?</summary><p>Ortak veriler 90 gün saklanır ve bu sürede ikiniz de kendi kopyanızı indirebilirsiniz. Aynı kişiyle yeniden bağlanırsanız geri gelir; 90 gün sonunda silinir.</p></details>
-      <details><summary>Aboneliği nasıl iptal ederim?</summary><p>Abonelik Apple hesabınız üzerinden yönetilir: iPhone'da Ayarlar → adınız → Abonelikler. Ücretsiz deneme bitmeden iptal ederseniz ücret alınmaz.</p></details>
-      <details><summary>Hesabımı nasıl silerim?</summary><p>Uygulamada Ayarlar → Gizlilik &amp; Güvenlik → Hesabımı sil. Kendi verileriniz hemen silinir; ortak veriler eşinizde 90 gün daha kalır.</p></details>
+      <details style="background:#fff"><summary>Eşimle nasıl bağlanırım?</summary><p>Uygulamaya girdikten sonra size özel bir davet kodu oluşur. Eşiniz kodu kendi telefonunda girer, ortak alanınız hazır olur.</p></details>
+      <details style="background:#fff"><summary>Premium'u ikimiz de mi almalıyız?</summary><p>Hayır. Biriniz Premium alır, ikiniz de Premium olursunuz. Eşinizin ekranında kimin sayesinde Premium olduğu yazar.</p></details>
+      <details style="background:#fff"><summary>Telefonumu değiştirirsem verilerim kaybolur mu?</summary><p>Hayır. Verileriniz telefonda değil, hesabınızda saklanır. Yeni telefonda aynı hesapla giriş yapmanız yeterli.</p></details>
+      <details style="background:#fff"><summary>Bağlantıyı kaldırırsak ortak verilere ne olur?</summary><p>Ortak veriler 90 gün saklanır ve bu sürede ikiniz de kendi kopyanızı indirebilirsiniz. Aynı kişiyle yeniden bağlanırsanız geri gelir; 90 gün sonunda silinir.</p></details>
+      <details style="background:#fff"><summary>Aboneliği nasıl iptal ederim?</summary><p>Abonelik Apple hesabınız üzerinden yönetilir: iPhone'da Ayarlar → adınız → Abonelikler. Ücretsiz deneme bitmeden iptal ederseniz ücret alınmaz.</p></details>
+      <details style="background:#fff"><summary>Hesabımı nasıl silerim?</summary><p>Uygulamada Ayarlar → Gizlilik &amp; Güvenlik → Hesabımı sil. Kendi verileriniz hemen silinir; ortak veriler eşinizde 90 gün daha kalır.</p></details>
+    </div>
+  </section>
+
+  <section class="kapanis">
+    <span class="yildiz" style="top:40px;left:12%">✦</span><span class="yildiz" style="bottom:50px;left:22%">✦</span><span class="yildiz" style="top:60px;right:15%">✦</span><span class="yildiz" style="bottom:40px;right:10%">✦</span>
+    <div class="kap">
+      <h2>Tam Bizlik'i birlikte deneyin.</h2>
+      <p>Ücretsiz başlayın, eşinizi davet edin. Ortak alanınız bir dakikada hazır.</p>
+      <a class="magaza" href="#" aria-disabled="true"><span><small>Çok yakında</small>App Store'da</span></a>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="kap">
-    <span>© 2026 Tam Bizlik</span>
-    <nav>
-      <a href="/gizlilik/">Gizlilik Politikası</a>
-      <a href="/kvkk/">KVKK Aydınlatma Metni</a>
-      <a href="/kosullar/">Kullanım Koşulları</a>
-      <a href="mailto:destek@tambizlik.com.tr">destek@tambizlik.com.tr</a>
-    </nav>
+  <div class="kap" style="display:block">
+    <div class="alt-izgara">
+      <div><a class="logo" href="/"><span class="isaret">💜</span>Tam Bizlik</a><p>Evli çiftler için ortak hayat uygulaması.</p></div>
+      <div><h5>Uygulama</h5><a href="#ozellikler">Özellikler</a><a href="#premium">Premium</a><a href="#guven">Güvenlik</a><a href="#sss">Sık sorulanlar</a></div>
+      <div><h5>Yardım</h5><a href="mailto:destek@tambizlik.com.tr">destek@tambizlik.com.tr</a><a href="#sss">Hesap silme</a><a href="#sss">Abonelik iptali</a></div>
+      <div><h5>Yasal</h5><a href="/gizlilik/">Gizlilik Politikası</a><a href="/kvkk/">KVKK Aydınlatma Metni</a><a href="/kosullar/">Kullanım Koşulları</a></div>
+    </div>
+    <div class="telif">© 2026 Tam Bizlik</div>
   </div>
 </footer>
 
