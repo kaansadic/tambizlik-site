@@ -25,7 +25,7 @@ header.ust { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255
 header.ust .kap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
 .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--metin); }
 .logo:hover { text-decoration: none; }
-.logo .isaret { width: 32px; height: 32px; border-radius: 9px; background: var(--mor); color: #fff; display: grid; place-items: center; font-size: 17px; }
+.logo .isaret { width: 32px; height: 32px; border-radius: 9px; display: block; }
 nav.menu { display: flex; gap: 22px; font-size: 14px; }
 nav.menu a { color: var(--ikincil); }
 @media (max-width: 640px) { nav.menu { display: none; } }
