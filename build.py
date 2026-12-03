@@ -81,6 +81,8 @@ sablon = open(os.path.join(KOK, 'yasal-sablon.html'), encoding='utf-8').read()
 eksik = []
 for md, (klasor, baslik) in SAYFALAR.items():
     metin = open(os.path.join(KAYNAK, md), encoding='utf-8').read()
+    # [AVUKAT: ...] notları yalnızca kaynak metinde kalır, sitede gösterilmez
+    metin = re.sub(r' ?\[AVUKAT[^\]]*\]', '', metin)
     bos = sorted(set(re.findall(r'\[(?:ADRES|TARİH|İLETİŞİM E-POSTASI|X|DOĞRULA)\]', metin)))
     if bos:
         eksik.append(f'{md}: {", ".join(bos)}')
